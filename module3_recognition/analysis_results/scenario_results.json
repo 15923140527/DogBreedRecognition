@@ -1,0 +1,22 @@
+{
+  "正常": {
+    "breed": "Shiba Inu",
+    "confidence": 0.9025,
+    "time_ms": 474.7
+  },
+  "遮挡": {
+    "breed": "German Shepherd Dog",
+    "confidence": 0.4069,
+    "time_ms": 42.8
+  },
+  "低光照": {
+    "breed": "Siberian Husky",
+    "confidence": 0.0967,
+    "time_ms": 42.1
+  },
+  "复杂背景": {
+    "breed": "Shiba Inu",
+    "confidence": 0.7286,
+    "time_ms": 40.3
+  }
+}

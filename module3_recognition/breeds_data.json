@@ -1,0 +1,2582 @@
+{
+  "Affenpinscher": {
+    "name_cn": "艾芬品犬",
+    "name_en": "Affenpinscher",
+    "origin": "德国",
+    "group": "玩具犬组",
+    "size": "小型犬",
+    "weight": "3-4 kg",
+    "height": "23-30 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、好奇、勇敢、固执",
+    "coat": "粗硬刚毛",
+    "exercise": "低运动量，每天20-30分钟",
+    "trainability": "中等，有时固执",
+    "health_risks": [
+      "髌骨脱位",
+      "髋关节发育不良",
+      "呼吸问题"
+    ]
+  },
+  "Akita": {
+    "name_cn": "秋田犬",
+    "name_en": "Akita",
+    "origin": "日本",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "32-59 kg",
+    "height": "61-71 cm",
+    "lifespan": "10-13 年",
+    "temperament": "忠诚、勇敢、警觉、独立",
+    "coat": "双层被毛，厚而密",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "需有经验的主人，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "甲状腺功能减退",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "Alaskan Malamute": {
+    "name_cn": "阿拉斯加雪橇犬",
+    "name_en": "Alaskan Malamute",
+    "origin": "美国(阿拉斯加)",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "34-43 kg",
+    "height": "58-64 cm",
+    "lifespan": "10-14 年",
+    "temperament": "友好、忠诚、精力充沛、独立",
+    "coat": "厚密双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "软骨发育异常",
+      "遗传性多神经病变"
+    ]
+  },
+  "American Bulldog": {
+    "name_cn": "美国斗牛犬",
+    "name_en": "American Bulldog",
+    "origin": "美国",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "27-54 kg",
+    "height": "50-70 cm",
+    "lifespan": "10-15 年",
+    "temperament": "忠诚、自信、勇敢、友好",
+    "coat": "短毛，光滑",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "需早期社会化训练",
+    "health_risks": [
+      "髋关节发育不良",
+      "皮肤过敏",
+      "樱桃眼"
+    ]
+  },
+  "American Eskimo Dog": {
+    "name_cn": "美国爱斯基摩犬",
+    "name_en": "American Eskimo Dog",
+    "origin": "美国",
+    "group": "非运动犬组",
+    "size": "中小型犬",
+    "weight": "3-16 kg",
+    "height": "23-48 cm",
+    "lifespan": "12-15 年",
+    "temperament": "聪明、活泼、警惕、友善",
+    "coat": "厚密白色双层被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "高，聪明易训",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髋关节发育不良",
+      "髌骨脱位"
+    ]
+  },
+  "American Pit Bull Terrier": {
+    "name_cn": "美国比特犬",
+    "name_en": "American Pit Bull Terrier",
+    "origin": "美国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "14-27 kg",
+    "height": "43-53 cm",
+    "lifespan": "12-16 年",
+    "temperament": "自信、热情、忠诚、勇敢",
+    "coat": "短毛，光滑有光泽",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高但需坚定主人",
+    "health_risks": [
+      "髋关节发育不良",
+      "过敏",
+      "甲状腺功能减退"
+    ]
+  },
+  "American Staffordshire Bull Terrier": {
+    "name_cn": "美国斯塔福郡梗",
+    "name_en": "American Staffordshire Bull Terrier",
+    "origin": "美国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "25-32 kg",
+    "height": "43-48 cm",
+    "lifespan": "12-16 年",
+    "temperament": "聪明、自信、友善、勇敢",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时",
+    "trainability": "高，需正向激励",
+    "health_risks": [
+      "髋关节发育不良",
+      "心脏病",
+      "皮肤过敏"
+    ]
+  },
+  "American Staffordshire Terrier": {
+    "name_cn": "美国斯塔福郡梗",
+    "name_en": "American Staffordshire Terrier",
+    "origin": "美国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "25-32 kg",
+    "height": "43-48 cm",
+    "lifespan": "12-16 年",
+    "temperament": "聪明、自信、友善、勇敢",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时",
+    "trainability": "高，需正向激励",
+    "health_risks": [
+      "髋关节发育不良",
+      "心脏病",
+      "皮肤过敏"
+    ]
+  },
+  "American Staffy": {
+    "name_cn": "美国斯塔福郡梗",
+    "name_en": "American Staffy",
+    "origin": "美国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "25-32 kg",
+    "height": "43-48 cm",
+    "lifespan": "12-16 年",
+    "temperament": "聪明、自信、友善、勇敢",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时",
+    "trainability": "高，需正向激励",
+    "health_risks": [
+      "髋关节发育不良",
+      "心脏病",
+      "皮肤过敏"
+    ]
+  },
+  "Amstaff": {
+    "name_cn": "美国斯塔福郡梗",
+    "name_en": "Amstaff",
+    "origin": "美国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "25-32 kg",
+    "height": "43-48 cm",
+    "lifespan": "12-16 年",
+    "temperament": "聪明、自信、友善、勇敢",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时",
+    "trainability": "高，需正向激励",
+    "health_risks": [
+      "髋关节发育不良",
+      "心脏病",
+      "皮肤过敏"
+    ]
+  },
+  "Anatolian Shepherd": {
+    "name_cn": "安纳托利亚牧羊犬",
+    "name_en": "Anatolian Shepherd",
+    "origin": "土耳其",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "36-68 kg",
+    "height": "71-81 cm",
+    "lifespan": "11-13 年",
+    "temperament": "忠诚、独立、警觉、保护性强",
+    "coat": "短到中等长度双层被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "独立性强，需耐心",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "甲状腺功能减退"
+    ]
+  },
+  "Aussiedoodle": {
+    "name_cn": "澳贵犬",
+    "name_en": "Aussiedoodle",
+    "origin": "澳大利亚/美国",
+    "group": "混血犬",
+    "size": "中型犬",
+    "weight": "11-32 kg",
+    "height": "36-58 cm",
+    "lifespan": "10-15 年",
+    "temperament": "聪明、活泼、友善、亲人",
+    "coat": "卷毛或波浪状被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "极高，聪明易训",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "癫痫"
+    ]
+  },
+  "Australian Bulldog": {
+    "name_cn": "澳大利亚斗牛犬",
+    "name_en": "Australian Bulldog",
+    "origin": "澳大利亚",
+    "group": "非运动犬组",
+    "size": "中型犬",
+    "weight": "23-36 kg",
+    "height": "43-51 cm",
+    "lifespan": "10-12 年",
+    "temperament": "忠诚、温和、勇敢、亲人",
+    "coat": "短毛，光滑",
+    "exercise": "低到中等运动量",
+    "trainability": "中等，有时固执",
+    "health_risks": [
+      "呼吸问题",
+      "皮肤过敏",
+      "髋关节发育不良"
+    ]
+  },
+  "Australian Cattle Dog": {
+    "name_cn": "澳大利亚牧牛犬",
+    "name_en": "Australian Cattle Dog",
+    "origin": "澳大利亚",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "15-22 kg",
+    "height": "43-51 cm",
+    "lifespan": "12-16 年",
+    "temperament": "忠诚、勤奋、聪明、警惕",
+    "coat": "短而密的双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极聪明但独立",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髋关节发育不良",
+      "耳聋"
+    ]
+  },
+  "Australian Kelpie": {
+    "name_cn": "澳大利亚凯尔皮犬",
+    "name_en": "Australian Kelpie",
+    "origin": "澳大利亚",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "14-20 kg",
+    "height": "43-51 cm",
+    "lifespan": "10-15 年",
+    "temperament": "聪明、精力充沛、忠诚、勤奋",
+    "coat": "短而密的双层被毛",
+    "exercise": "极高运动量，每天1-2小时",
+    "trainability": "极高，工作欲望强",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髋关节发育不良",
+      "小脑发育不全"
+    ]
+  },
+  "Australian Shepherd": {
+    "name_cn": "澳大利亚牧羊犬",
+    "name_en": "Australian Shepherd",
+    "origin": "美国",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "16-32 kg",
+    "height": "46-58 cm",
+    "lifespan": "12-15 年",
+    "temperament": "聪明、活泼、忠诚、勤劳",
+    "coat": "中等长度双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极高，学习能力强",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "MDR1基因突变"
+    ]
+  },
+  "Australian Stumpy Tail Cattle Dog": {
+    "name_cn": "澳洲短尾牧牛犬",
+    "name_en": "Australian Stumpy Tail Cattle Dog",
+    "origin": "澳大利亚",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "16-23 kg",
+    "height": "43-51 cm",
+    "lifespan": "12-15 年",
+    "temperament": "忠诚、警惕、勤奋、勇敢",
+    "coat": "短而密的双层被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高，需坚定领导",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髋关节发育不良",
+      "耳聋"
+    ]
+  },
+  "Australian Terrier": {
+    "name_cn": "澳大利亚梗",
+    "name_en": "Australian Terrier",
+    "origin": "澳大利亚",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "5-7 kg",
+    "height": "23-28 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、勇敢、自信、忠诚",
+    "coat": "粗硬直毛",
+    "exercise": "中等运动量，每天30分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髌骨脱位",
+      "糖尿病",
+      "过敏"
+    ]
+  },
+  "Basenji": {
+    "name_cn": "巴辛吉犬",
+    "name_en": "Basenji",
+    "origin": "中非",
+    "group": "狩猎犬组",
+    "size": "小型犬",
+    "weight": "9-11 kg",
+    "height": "40-43 cm",
+    "lifespan": "12-16 年",
+    "temperament": "聪明、独立、警觉、好奇",
+    "coat": "短而光滑的被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "范可尼综合征",
+      "进行性视网膜萎缩",
+      "甲状腺功能减退"
+    ]
+  },
+  "Basset Hound": {
+    "name_cn": "巴吉度猎犬",
+    "name_en": "Basset Hound",
+    "origin": "法国",
+    "group": "狩猎犬组",
+    "size": "中型犬",
+    "weight": "20-29 kg",
+    "height": "28-38 cm",
+    "lifespan": "10-12 年",
+    "temperament": "温和、友善、忠诚、固执",
+    "coat": "短而光滑的被毛",
+    "exercise": "低到中等运动量",
+    "trainability": "较低，固执但温和",
+    "health_risks": [
+      "椎间盘疾病",
+      "耳部感染",
+      "眼睑内翻"
+    ]
+  },
+  "Beagle": {
+    "name_cn": "比格犬",
+    "name_en": "Beagle",
+    "origin": "英国",
+    "group": "狩猎犬组",
+    "size": "中小型犬",
+    "weight": "9-11 kg",
+    "height": "33-41 cm",
+    "lifespan": "12-15 年",
+    "temperament": "友好、好奇、活泼、温和",
+    "coat": "短而密的被毛",
+    "exercise": "中等运动量，每天30-60分钟",
+    "trainability": "中等，食物驱动型",
+    "health_risks": [
+      "椎间盘疾病",
+      "髋关节发育不良",
+      "癫痫"
+    ]
+  },
+  "Belgian Malinois": {
+    "name_cn": "比利时马林诺斯犬",
+    "name_en": "Belgian Malinois",
+    "origin": "比利时",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "25-34 kg",
+    "height": "56-66 cm",
+    "lifespan": "14-16 年",
+    "temperament": "聪明、勇敢、勤奋、忠诚",
+    "coat": "短而直的双层被毛",
+    "exercise": "极高运动量，每天2小时以上",
+    "trainability": "极高，军警首选",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "Belgian Shepherd": {
+    "name_cn": "比利时牧羊犬",
+    "name_en": "Belgian Shepherd",
+    "origin": "比利时",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "25-34 kg",
+    "height": "56-66 cm",
+    "lifespan": "10-14 年",
+    "temperament": "聪明、忠诚、警觉、勤奋",
+    "coat": "长毛或短毛双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极高，服从性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "癫痫",
+      "甲状腺功能减退"
+    ]
+  },
+  "Bernese Mountain Dog": {
+    "name_cn": "伯恩山犬",
+    "name_en": "Bernese Mountain Dog",
+    "origin": "瑞士",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "32-50 kg",
+    "height": "58-70 cm",
+    "lifespan": "6-10 年",
+    "temperament": "温和、忠诚、友善、平静",
+    "coat": "长而厚的三色被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "高，温和易训",
+    "health_risks": [
+      "恶性肿瘤",
+      "髋关节发育不良",
+      "肘关节发育不良"
+    ]
+  },
+  "Bichon Frise": {
+    "name_cn": "比熊犬",
+    "name_en": "Bichon Frise",
+    "origin": "法国/比利时",
+    "group": "非运动犬组",
+    "size": "小型犬",
+    "weight": "3-5 kg",
+    "height": "23-30 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、友善、温柔、爱玩",
+    "coat": "卷曲浓密白色被毛",
+    "exercise": "低运动量，每天20-30分钟",
+    "trainability": "中等，需耐心",
+    "health_risks": [
+      "过敏",
+      "髌骨脱位",
+      "牙科疾病"
+    ]
+  },
+  "Black and Tan Coonhound": {
+    "name_cn": "黑褐猎浣熊犬",
+    "name_en": "Black and Tan Coonhound",
+    "origin": "美国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "23-34 kg",
+    "height": "58-69 cm",
+    "lifespan": "10-12 年",
+    "temperament": "友善、温和、忠诚、独立",
+    "coat": "短而密的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "眼睑外翻"
+    ]
+  },
+  "Bloodhound": {
+    "name_cn": "寻血猎犬",
+    "name_en": "Bloodhound",
+    "origin": "比利时/法国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "36-50 kg",
+    "height": "58-69 cm",
+    "lifespan": "10-12 年",
+    "temperament": "温和、固执、忠诚、好奇",
+    "coat": "短而密的被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "较低，嗅觉驱动型",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "耳部感染"
+    ]
+  },
+  "Blue Heeler": {
+    "name_cn": "蓝色赫勒犬",
+    "name_en": "Blue Heeler",
+    "origin": "澳大利亚",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "15-22 kg",
+    "height": "43-51 cm",
+    "lifespan": "12-16 年",
+    "temperament": "忠诚、勤奋、聪明、警惕",
+    "coat": "短而密的双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极高，工作犬标准",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髋关节发育不良",
+      "耳聋"
+    ]
+  },
+  "Bluetick Coonhound": {
+    "name_cn": "蓝斑猎浣熊犬",
+    "name_en": "Bluetick Coonhound",
+    "origin": "美国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "20-36 kg",
+    "height": "53-69 cm",
+    "lifespan": "11-12 年",
+    "temperament": "忠诚、聪明、活泼、友善",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "胃扭转"
+    ]
+  },
+  "Border Collie": {
+    "name_cn": "边境牧羊犬",
+    "name_en": "Border Collie",
+    "origin": "英国",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "12-20 kg",
+    "height": "46-56 cm",
+    "lifespan": "12-15 年",
+    "temperament": "极聪明、精力充沛、忠诚、勤劳",
+    "coat": "中等长度双层被毛",
+    "exercise": "极高运动量，每天2小时以上",
+    "trainability": "极高，智商排名第一",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "癫痫"
+    ]
+  },
+  "Border Terrier": {
+    "name_cn": "边境梗",
+    "name_en": "Border Terrier",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "5-7 kg",
+    "height": "28-36 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、友善、勇敢、适应力强",
+    "coat": "短而密的刚毛",
+    "exercise": "中等运动量，每天30-60分钟",
+    "trainability": "较易训练，有一定独立性",
+    "health_risks": [
+      "髌骨脱位",
+      "进行性视网膜萎缩",
+      "过敏"
+    ]
+  },
+  "Boston Terrier": {
+    "name_cn": "波士顿梗",
+    "name_en": "Boston Terrier",
+    "origin": "美国",
+    "group": "非运动犬组",
+    "size": "小型犬",
+    "weight": "5-11 kg",
+    "height": "38-43 cm",
+    "lifespan": "11-13 年",
+    "temperament": "友善、活泼、聪明、温和",
+    "coat": "短而光滑的被毛",
+    "exercise": "低到中等运动量",
+    "trainability": "高，易训",
+    "health_risks": [
+      "呼吸问题",
+      "眼部疾病",
+      "髌骨脱位"
+    ]
+  },
+  "Boxer": {
+    "name_cn": "拳师犬",
+    "name_en": "Boxer",
+    "origin": "德国",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "25-32 kg",
+    "height": "53-64 cm",
+    "lifespan": "10-12 年",
+    "temperament": "活泼、忠诚、友善、勇敢",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高，但有时顽皮",
+    "health_risks": [
+      "心肌病",
+      "髋关节发育不良",
+      "癌症"
+    ]
+  },
+  "Brittany": {
+    "name_cn": "布列塔尼犬",
+    "name_en": "Brittany",
+    "origin": "法国",
+    "group": "运动犬组",
+    "size": "中型犬",
+    "weight": "14-20 kg",
+    "height": "44-52 cm",
+    "lifespan": "12-14 年",
+    "temperament": "活泼、热情、聪明、友善",
+    "coat": "中等长度平直或波浪被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高，热情好学",
+    "health_risks": [
+      "髋关节发育不良",
+      "癫痫",
+      "甲状腺功能减退"
+    ]
+  },
+  "Bull Arab": {
+    "name_cn": "阿拉伯斗牛犬",
+    "name_en": "Bull Arab",
+    "origin": "澳大利亚",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "30-45 kg",
+    "height": "61-69 cm",
+    "lifespan": "10-15 年",
+    "temperament": "忠诚、勇敢、温和、冷静",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，需有经验的主人",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "皮肤过敏"
+    ]
+  },
+  "Bull Terrier": {
+    "name_cn": "斗牛梗",
+    "name_en": "Bull Terrier",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "22-32 kg",
+    "height": "45-55 cm",
+    "lifespan": "10-14 年",
+    "temperament": "活泼、固执、忠诚、勇敢",
+    "coat": "短而平直的被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "中等，有时顽固",
+    "health_risks": [
+      "心脏病",
+      "肾病",
+      "皮肤过敏"
+    ]
+  },
+  "Bulldog": {
+    "name_cn": "英国斗牛犬",
+    "name_en": "Bulldog",
+    "origin": "英国",
+    "group": "非运动犬组",
+    "size": "中型犬",
+    "weight": "18-25 kg",
+    "height": "31-40 cm",
+    "lifespan": "8-10 年",
+    "temperament": "温和、勇敢、忠诚、固执",
+    "coat": "短而光滑的被毛",
+    "exercise": "低运动量，每天15-20分钟",
+    "trainability": "较低，固执但温和",
+    "health_risks": [
+      "呼吸问题",
+      "皮肤过敏",
+      "髋关节发育不良"
+    ]
+  },
+  "Bullmastiff": {
+    "name_cn": "斗牛獒犬",
+    "name_en": "Bullmastiff",
+    "origin": "英国",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "45-59 kg",
+    "height": "61-69 cm",
+    "lifespan": "7-9 年",
+    "temperament": "忠诚、勇敢、警觉、温和",
+    "coat": "短而密的被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，需坚定主人",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "胃扭转"
+    ]
+  },
+  "Cairn Terrier": {
+    "name_cn": "凯恩梗",
+    "name_en": "Cairn Terrier",
+    "origin": "苏格兰",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "5-7 kg",
+    "height": "23-28 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、勇敢、独立、好奇",
+    "coat": "粗硬双层被毛",
+    "exercise": "中等运动量，每天30分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髌骨脱位",
+      "眼疾",
+      "肝脏分流"
+    ]
+  },
+  "Canaan Dog": {
+    "name_cn": "迦南犬",
+    "name_en": "Canaan Dog",
+    "origin": "以色列",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "16-25 kg",
+    "height": "48-61 cm",
+    "lifespan": "12-15 年",
+    "temperament": "警觉、忠诚、聪明、独立",
+    "coat": "短到中等长度双层被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "甲状腺功能减退",
+      "癫痫"
+    ]
+  },
+  "Cane Corso": {
+    "name_cn": "卡斯罗犬",
+    "name_en": "Cane Corso",
+    "origin": "意大利",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "40-50 kg",
+    "height": "58-70 cm",
+    "lifespan": "9-12 年",
+    "temperament": "忠诚、警觉、自信、保护性强",
+    "coat": "短而密的被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "高，需有经验主人",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "眼睑内翻"
+    ]
+  },
+  "Cardigan Welsh Corgi": {
+    "name_cn": "卡迪根威尔士柯基",
+    "name_en": "Cardigan Welsh Corgi",
+    "origin": "威尔士",
+    "group": "牧羊犬组",
+    "size": "小型犬",
+    "weight": "11-17 kg",
+    "height": "25-33 cm",
+    "lifespan": "12-15 年",
+    "temperament": "忠诚、聪明、温和、勤劳",
+    "coat": "中等长度双层被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "高，易训",
+    "health_risks": [
+      "椎间盘疾病",
+      "进行性视网膜萎缩",
+      "髋关节发育不良"
+    ]
+  },
+  "Carolina Dog": {
+    "name_cn": "卡罗莱纳犬",
+    "name_en": "Carolina Dog",
+    "origin": "美国",
+    "group": "原始犬组",
+    "size": "中型犬",
+    "weight": "14-20 kg",
+    "height": "45-56 cm",
+    "lifespan": "12-15 年",
+    "temperament": "独立、忠诚、警觉、适应力强",
+    "coat": "短而密的被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，原始本能强",
+    "health_risks": [
+      "髋关节发育不良",
+      "过敏",
+      "甲状腺功能减退"
+    ]
+  },
+  "Catahoula": {
+    "name_cn": "卡塔胡拉豹犬",
+    "name_en": "Catahoula",
+    "origin": "美国",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "23-43 kg",
+    "height": "56-66 cm",
+    "lifespan": "10-14 年",
+    "temperament": "独立、保护性强、忠诚、精力充沛",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，需坚定领导",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳聋",
+      "眼部疾病"
+    ]
+  },
+  "Catahoula Leopard Dog": {
+    "name_cn": "卡塔胡拉豹犬",
+    "name_en": "Catahoula Leopard Dog",
+    "origin": "美国",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "23-43 kg",
+    "height": "56-66 cm",
+    "lifespan": "10-14 年",
+    "temperament": "独立、保护性强、忠诚、精力充沛",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，需坚定领导",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳聋",
+      "眼部疾病"
+    ]
+  },
+  "Cattle Dog": {
+    "name_cn": "牧牛犬",
+    "name_en": "Cattle Dog",
+    "origin": "澳大利亚",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "15-22 kg",
+    "height": "43-51 cm",
+    "lifespan": "12-16 年",
+    "temperament": "忠诚、勤奋、聪明、警惕",
+    "coat": "短而密的双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极高",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髋关节发育不良",
+      "耳聋"
+    ]
+  },
+  "Cavalier King Charles Spaniel": {
+    "name_cn": "骑士查理王小猎犬",
+    "name_en": "Cavalier King Charles Spaniel",
+    "origin": "英国",
+    "group": "玩具犬组",
+    "size": "小型犬",
+    "weight": "5-8 kg",
+    "height": "30-33 cm",
+    "lifespan": "9-14 年",
+    "temperament": "温柔、友善、活泼、亲人",
+    "coat": "中等长度丝质被毛",
+    "exercise": "低到中等运动量",
+    "trainability": "高，温和易训",
+    "health_risks": [
+      "二尖瓣心脏病",
+      "脊髓空洞症",
+      "髋关节发育不良"
+    ]
+  },
+  "Chesapeake Bay Retriever": {
+    "name_cn": "切萨皮克湾寻回犬",
+    "name_en": "Chesapeake Bay Retriever",
+    "origin": "美国",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "25-36 kg",
+    "height": "53-66 cm",
+    "lifespan": "10-13 年",
+    "temperament": "忠诚、勇敢、聪明、独立",
+    "coat": "短而密的波浪状防水被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "甲状腺功能减退"
+    ]
+  },
+  "Chihuahua": {
+    "name_cn": "吉娃娃",
+    "name_en": "Chihuahua",
+    "origin": "墨西哥",
+    "group": "玩具犬组",
+    "size": "超小型犬",
+    "weight": "1-3 kg",
+    "height": "15-23 cm",
+    "lifespan": "12-20 年",
+    "temperament": "活泼、忠诚、警觉、勇敢",
+    "coat": "短毛或长毛",
+    "exercise": "低运动量，每天15-20分钟",
+    "trainability": "中等，需耐心",
+    "health_risks": [
+      "髌骨脱位",
+      "气管塌陷",
+      "牙科疾病"
+    ]
+  },
+  "Chow Chow": {
+    "name_cn": "松狮犬",
+    "name_en": "Chow Chow",
+    "origin": "中国",
+    "group": "非运动犬组",
+    "size": "中型犬",
+    "weight": "20-32 kg",
+    "height": "43-56 cm",
+    "lifespan": "9-15 年",
+    "temperament": "独立、忠诚、安静、保护性强",
+    "coat": "厚密蓬松双层被毛",
+    "exercise": "低到中等运动量",
+    "trainability": "较低，独立固执",
+    "health_risks": [
+      "髋关节发育不良",
+      "眼睑内翻",
+      "甲状腺功能减退"
+    ]
+  },
+  "Cocker Spaniel": {
+    "name_cn": "可卡犬",
+    "name_en": "Cocker Spaniel",
+    "origin": "美国",
+    "group": "运动犬组",
+    "size": "中小型犬",
+    "weight": "11-14 kg",
+    "height": "34-39 cm",
+    "lifespan": "10-14 年",
+    "temperament": "活泼、友善、温柔、快乐",
+    "coat": "中等长度丝质被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "高，温和易训",
+    "health_risks": [
+      "耳部感染",
+      "进行性视网膜萎缩",
+      "髋关节发育不良"
+    ]
+  },
+  "Collie": {
+    "name_cn": "柯利牧羊犬",
+    "name_en": "Collie",
+    "origin": "苏格兰",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "20-34 kg",
+    "height": "51-66 cm",
+    "lifespan": "10-14 年",
+    "temperament": "聪明、忠诚、优雅、温和",
+    "coat": "长毛或短毛双层被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "极高，温顺易训",
+    "health_risks": [
+      "MDR1基因突变",
+      "进行性视网膜萎缩",
+      "髋关节发育不良"
+    ]
+  },
+  "Coonhound": {
+    "name_cn": "猎浣熊犬",
+    "name_en": "Coonhound",
+    "origin": "美国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "20-36 kg",
+    "height": "53-69 cm",
+    "lifespan": "10-12 年",
+    "temperament": "友善、忠诚、独立、温和",
+    "coat": "短而密的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，嗅觉驱动",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "胃扭转"
+    ]
+  },
+  "Corgi": {
+    "name_cn": "柯基犬",
+    "name_en": "Corgi",
+    "origin": "威尔士",
+    "group": "牧羊犬组",
+    "size": "小型犬",
+    "weight": "11-14 kg",
+    "height": "25-30 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、聪明、忠诚、友善",
+    "coat": "中等长度双层被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "高，易训",
+    "health_risks": [
+      "椎间盘疾病",
+      "髋关节发育不良",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "Cross breed": {
+    "name_cn": "混血犬",
+    "name_en": "Cross breed",
+    "origin": "不固定",
+    "group": "混血犬",
+    "size": "不确定",
+    "weight": "不确定",
+    "height": "不确定",
+    "lifespan": "10-15 年",
+    "temperament": "因品种组合而异",
+    "coat": "不确定",
+    "exercise": "因犬而异",
+    "trainability": "因犬而异",
+    "health_risks": [
+      "因基因组合而异"
+    ]
+  },
+  "Dachshund": {
+    "name_cn": "腊肠犬",
+    "name_en": "Dachshund",
+    "origin": "德国",
+    "group": "狩猎犬组",
+    "size": "小型犬",
+    "weight": "7-14 kg",
+    "height": "20-23 cm",
+    "lifespan": "12-16 年",
+    "temperament": "活泼、勇敢、固执、好奇",
+    "coat": "短毛/长毛/刚毛三种",
+    "exercise": "低到中等运动量",
+    "trainability": "较低，固执",
+    "health_risks": [
+      "椎间盘疾病",
+      "髌骨脱位",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "Dalmatian": {
+    "name_cn": "斑点犬",
+    "name_en": "Dalmatian",
+    "origin": "克罗地亚",
+    "group": "非运动犬组",
+    "size": "中型犬",
+    "weight": "20-27 kg",
+    "height": "48-61 cm",
+    "lifespan": "10-13 年",
+    "temperament": "活泼、聪明、友善、精力充沛",
+    "coat": "短而光滑的白底黑斑被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高，但精力旺盛",
+    "health_risks": [
+      "耳聋",
+      "尿酸盐结石",
+      "髋关节发育不良"
+    ]
+  },
+  "Dingo": {
+    "name_cn": "澳洲野犬",
+    "name_en": "Dingo",
+    "origin": "澳大利亚",
+    "group": "原始犬组",
+    "size": "中型犬",
+    "weight": "13-24 kg",
+    "height": "48-58 cm",
+    "lifespan": "12-14 年",
+    "temperament": "独立、警觉、聪明、野性强",
+    "coat": "短而密的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "低，野生本能强",
+    "health_risks": [
+      "髋关节发育不良",
+      "寄生虫",
+      "遗传多样性低"
+    ]
+  },
+  "Dogo Argentino": {
+    "name_cn": "阿根廷杜高犬",
+    "name_en": "Dogo Argentino",
+    "origin": "阿根廷",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "36-45 kg",
+    "height": "60-68 cm",
+    "lifespan": "9-15 年",
+    "temperament": "忠诚、勇敢、保护性强、友善",
+    "coat": "短而光滑的白色被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，需有经验主人",
+    "health_risks": [
+      "耳聋",
+      "髋关节发育不良",
+      "皮肤过敏"
+    ]
+  },
+  "Dogue De Bordeaux": {
+    "name_cn": "波尔多犬",
+    "name_en": "Dogue De Bordeaux",
+    "origin": "法国",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "45-68 kg",
+    "height": "58-69 cm",
+    "lifespan": "5-8 年",
+    "temperament": "忠诚、温和、勇敢、保护性强",
+    "coat": "短而密的被毛",
+    "exercise": "低到中等运动量",
+    "trainability": "中等，需早期社会化",
+    "health_risks": [
+      "心脏病",
+      "髋关节发育不良",
+      "呼吸问题"
+    ]
+  },
+  "Dutch Shepherd": {
+    "name_cn": "荷兰牧羊犬",
+    "name_en": "Dutch Shepherd",
+    "origin": "荷兰",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "20-32 kg",
+    "height": "55-62 cm",
+    "lifespan": "11-14 年",
+    "temperament": "忠诚、聪明、勤奋、可靠",
+    "coat": "短毛/长毛/刚毛三种",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极高，工作犬标准",
+    "health_risks": [
+      "髋关节发育不良",
+      "甲状腺功能减退",
+      "MDR1基因突变"
+    ]
+  },
+  "English Mastiff": {
+    "name_cn": "英国獒犬",
+    "name_en": "English Mastiff",
+    "origin": "英国",
+    "group": "工作犬组",
+    "size": "巨型犬",
+    "weight": "54-100 kg",
+    "height": "70-91 cm",
+    "lifespan": "6-10 年",
+    "temperament": "温和、忠诚、勇敢、平静",
+    "coat": "短而密的被毛",
+    "exercise": "低到中等运动量",
+    "trainability": "中等，温和但固执",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "心肌病"
+    ]
+  },
+  "English Pointer": {
+    "name_cn": "英国指示犬",
+    "name_en": "English Pointer",
+    "origin": "英国",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "20-34 kg",
+    "height": "58-71 cm",
+    "lifespan": "12-17 年",
+    "temperament": "友善、忠诚、精力充沛、优雅",
+    "coat": "短而光滑的被毛",
+    "exercise": "极高运动量，每天1-2小时",
+    "trainability": "高，温和易训",
+    "health_risks": [
+      "髋关节发育不良",
+      "甲状腺功能减退",
+      "耳部感染"
+    ]
+  },
+  "English Setter": {
+    "name_cn": "英国雪达犬",
+    "name_en": "English Setter",
+    "origin": "英国",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "20-36 kg",
+    "height": "58-69 cm",
+    "lifespan": "10-12 年",
+    "temperament": "温和、友善、活泼、忠诚",
+    "coat": "长而丝质的羽毛状被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "甲状腺功能减退"
+    ]
+  },
+  "English Shepherd": {
+    "name_cn": "英国牧羊犬",
+    "name_en": "English Shepherd",
+    "origin": "英国",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "18-30 kg",
+    "height": "46-58 cm",
+    "lifespan": "12-15 年",
+    "temperament": "聪明、忠诚、勤劳、温和",
+    "coat": "中等长度双层被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "极高，工作犬标准",
+    "health_risks": [
+      "髋关节发育不良",
+      "MDR1基因突变",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "English Staffordshire Bull Terrier": {
+    "name_cn": "英国斯塔福郡斗牛梗",
+    "name_en": "English Staffordshire Bull Terrier",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "13-17 kg",
+    "height": "36-41 cm",
+    "lifespan": "12-14 年",
+    "temperament": "勇敢、忠诚、活泼、亲人",
+    "coat": "短而光滑的被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "高，友善易训",
+    "health_risks": [
+      "髋关节发育不良",
+      "皮肤过敏",
+      "遗传性白内障"
+    ]
+  },
+  "Flat-Coated Retriever": {
+    "name_cn": "平毛寻回犬",
+    "name_en": "Flat-Coated Retriever",
+    "origin": "英国",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "25-36 kg",
+    "height": "56-61 cm",
+    "lifespan": "8-14 年",
+    "temperament": "活泼、友善、乐观、忠诚",
+    "coat": "中等长度光滑平直被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高，热情好学",
+    "health_risks": [
+      "恶性肿瘤",
+      "髋关节发育不良",
+      "髌骨脱位"
+    ]
+  },
+  "Foxhound": {
+    "name_cn": "猎狐犬",
+    "name_en": "Foxhound",
+    "origin": "英国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "25-34 kg",
+    "height": "53-64 cm",
+    "lifespan": "11-13 年",
+    "temperament": "友善、温和、独立、忠诚",
+    "coat": "短而密的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，嗅觉驱动",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "癫痫"
+    ]
+  },
+  "French Bulldog": {
+    "name_cn": "法国斗牛犬",
+    "name_en": "French Bulldog",
+    "origin": "法国",
+    "group": "非运动犬组",
+    "size": "小型犬",
+    "weight": "8-14 kg",
+    "height": "28-30 cm",
+    "lifespan": "10-14 年",
+    "temperament": "温和、活泼、友善、适应力强",
+    "coat": "短而光滑的被毛",
+    "exercise": "低运动量，每天15-20分钟",
+    "trainability": "中等，有时固执",
+    "health_risks": [
+      "呼吸问题",
+      "椎间盘疾病",
+      "皮肤过敏"
+    ]
+  },
+  "German Shepherd": {
+    "name_cn": "德国牧羊犬",
+    "name_en": "German Shepherd",
+    "origin": "德国",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "22-40 kg",
+    "height": "55-65 cm",
+    "lifespan": "9-13 年",
+    "temperament": "忠诚、聪明、勇敢、警觉",
+    "coat": "双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极高，服从性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "退行性脊髓病"
+    ]
+  },
+  "German Shepherd Dog": {
+    "name_cn": "德国牧羊犬",
+    "name_en": "German Shepherd Dog",
+    "origin": "德国",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "22-40 kg",
+    "height": "55-65 cm",
+    "lifespan": "9-13 年",
+    "temperament": "忠诚、聪明、勇敢、警觉",
+    "coat": "双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极高，服从性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "退行性脊髓病"
+    ]
+  },
+  "German Shorthaired Pointer": {
+    "name_cn": "德国短毛指示犬",
+    "name_en": "German Shorthaired Pointer",
+    "origin": "德国",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "20-32 kg",
+    "height": "53-64 cm",
+    "lifespan": "10-12 年",
+    "temperament": "活泼、聪明、友善、精力充沛",
+    "coat": "短而密的被毛",
+    "exercise": "极高运动量，每天1-2小时",
+    "trainability": "高，聪明好学",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "甲状腺功能减退"
+    ]
+  },
+  "German Wirehaired Pointer": {
+    "name_cn": "德国刚毛指示犬",
+    "name_en": "German Wirehaired Pointer",
+    "origin": "德国",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "20-32 kg",
+    "height": "56-66 cm",
+    "lifespan": "12-14 年",
+    "temperament": "忠诚、聪明、活泼、坚定",
+    "coat": "刚毛状防水双层被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高，但有时独立",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "甲状腺功能减退"
+    ]
+  },
+  "Golden Retriever": {
+    "name_cn": "金毛寻回犬",
+    "name_en": "Golden Retriever",
+    "origin": "苏格兰",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "25-34 kg",
+    "height": "51-61 cm",
+    "lifespan": "10-12 年",
+    "temperament": "友善、忠诚、温和、聪明",
+    "coat": "中等长度金色防水被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "极高，温和易训",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "恶性肿瘤"
+    ]
+  },
+  "Great Dane": {
+    "name_cn": "大丹犬",
+    "name_en": "Great Dane",
+    "origin": "德国",
+    "group": "工作犬组",
+    "size": "巨型犬",
+    "weight": "45-90 kg",
+    "height": "71-86 cm",
+    "lifespan": "7-10 年",
+    "temperament": "温和、友善、忠诚、耐心",
+    "coat": "短而光滑的被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "胃扭转",
+      "心肌病",
+      "髋关节发育不良"
+    ]
+  },
+  "Great Pyrenees": {
+    "name_cn": "大白熊犬",
+    "name_en": "Great Pyrenees",
+    "origin": "法国/西班牙",
+    "group": "工作犬组",
+    "size": "巨型犬",
+    "weight": "36-54 kg",
+    "height": "64-81 cm",
+    "lifespan": "10-12 年",
+    "temperament": "温和、忠诚、独立、保护性强",
+    "coat": "厚密白色双层被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "骨肉瘤"
+    ]
+  },
+  "Greyhound": {
+    "name_cn": "灵缇犬",
+    "name_en": "Greyhound",
+    "origin": "埃及/英国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "27-32 kg",
+    "height": "68-76 cm",
+    "lifespan": "10-14 年",
+    "temperament": "温和、安静、独立、优雅",
+    "coat": "短而光滑的被毛",
+    "exercise": "短时间高强度奔跑+日常散步",
+    "trainability": "中等，温和独立",
+    "health_risks": [
+      "胃扭转",
+      "骨肉瘤",
+      "甲状腺功能减退"
+    ]
+  },
+  "Havanese": {
+    "name_cn": "哈瓦那犬",
+    "name_en": "Havanese",
+    "origin": "古巴",
+    "group": "玩具犬组",
+    "size": "小型犬",
+    "weight": "3-6 kg",
+    "height": "21-29 cm",
+    "lifespan": "13-15 年",
+    "temperament": "活泼、友善、聪明、亲人",
+    "coat": "长而柔软的丝质被毛",
+    "exercise": "低运动量，每天20-30分钟",
+    "trainability": "高，温和易训",
+    "health_risks": [
+      "髌骨脱位",
+      "进行性视网膜萎缩",
+      "心脏病"
+    ]
+  },
+  "Husky": {
+    "name_cn": "哈士奇",
+    "name_en": "Husky",
+    "origin": "西伯利亚",
+    "group": "工作犬组",
+    "size": "中型犬",
+    "weight": "16-27 kg",
+    "height": "51-60 cm",
+    "lifespan": "12-14 年",
+    "temperament": "友善、活泼、独立、顽皮",
+    "coat": "厚密双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "较低，独立顽皮",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "白内障"
+    ]
+  },
+  "Ibizan Hound": {
+    "name_cn": "伊比沙猎犬",
+    "name_en": "Ibizan Hound",
+    "origin": "西班牙",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "20-29 kg",
+    "height": "56-74 cm",
+    "lifespan": "10-12 年",
+    "temperament": "优雅、独立、活泼、温和",
+    "coat": "短毛或刚毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "过敏"
+    ]
+  },
+  "Irish Setter": {
+    "name_cn": "爱尔兰雪达犬",
+    "name_en": "Irish Setter",
+    "origin": "爱尔兰",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "25-34 kg",
+    "height": "58-67 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、友善、热情、忠诚",
+    "coat": "长而丝质的红色被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，有时顽皮",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "胃扭转"
+    ]
+  },
+  "Irish Wolfhound": {
+    "name_cn": "爱尔兰猎狼犬",
+    "name_en": "Irish Wolfhound",
+    "origin": "爱尔兰",
+    "group": "狩猎犬组",
+    "size": "巨型犬",
+    "weight": "47-54 kg",
+    "height": "76-86 cm",
+    "lifespan": "6-10 年",
+    "temperament": "温和、友善、忠诚、安静",
+    "coat": "粗硬被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "心脏病",
+      "骨肉瘤",
+      "胃扭转"
+    ]
+  },
+  "Jack Russell Terrier": {
+    "name_cn": "杰克罗素梗",
+    "name_en": "Jack Russell Terrier",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "5-8 kg",
+    "height": "25-38 cm",
+    "lifespan": "12-16 年",
+    "temperament": "活泼、勇敢、聪明、精力充沛",
+    "coat": "短毛/刚毛/碎毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，精力旺盛",
+    "health_risks": [
+      "髌骨脱位",
+      "耳聋",
+      "眼疾"
+    ]
+  },
+  "Kelpie": {
+    "name_cn": "凯尔皮犬",
+    "name_en": "Kelpie",
+    "origin": "澳大利亚",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "14-20 kg",
+    "height": "43-51 cm",
+    "lifespan": "10-15 年",
+    "temperament": "聪明、精力充沛、忠诚、勤奋",
+    "coat": "短而密的双层被毛",
+    "exercise": "极高运动量，每天1-2小时",
+    "trainability": "极高，工作犬",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髋关节发育不良",
+      "小脑发育不全"
+    ]
+  },
+  "Koolie": {
+    "name_cn": "库利犬",
+    "name_en": "Koolie",
+    "origin": "澳大利亚",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "13-24 kg",
+    "height": "40-58 cm",
+    "lifespan": "12-16 年",
+    "temperament": "聪明、忠诚、精力充沛、温和",
+    "coat": "短到中等长度被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "极高，工作犬标准",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "耳聋"
+    ]
+  },
+  "Labradoodle": {
+    "name_cn": "拉布拉多贵宾犬",
+    "name_en": "Labradoodle",
+    "origin": "澳大利亚",
+    "group": "混血犬",
+    "size": "中大型犬",
+    "weight": "15-30 kg",
+    "height": "35-61 cm",
+    "lifespan": "12-14 年",
+    "temperament": "友善、聪明、活泼、亲人",
+    "coat": "卷毛或波浪状被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "极高，导盲犬标准",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "耳部感染"
+    ]
+  },
+  "Labrador": {
+    "name_cn": "拉布拉多犬",
+    "name_en": "Labrador",
+    "origin": "加拿大",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "25-36 kg",
+    "height": "54-62 cm",
+    "lifespan": "10-14 年",
+    "temperament": "友善、活泼、忠诚、温和",
+    "coat": "短而密的防水双层被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "极高，导盲犬首选",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "肥胖"
+    ]
+  },
+  "Labrador Retriever": {
+    "name_cn": "拉布拉多寻回犬",
+    "name_en": "Labrador Retriever",
+    "origin": "加拿大",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "25-36 kg",
+    "height": "54-62 cm",
+    "lifespan": "10-14 年",
+    "temperament": "友善、活泼、忠诚、温和",
+    "coat": "短而密的防水双层被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "极高，导盲犬首选",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "肥胖"
+    ]
+  },
+  "Lhasa Apso": {
+    "name_cn": "拉萨犬",
+    "name_en": "Lhasa Apso",
+    "origin": "中国西藏",
+    "group": "非运动犬组",
+    "size": "小型犬",
+    "weight": "5-8 kg",
+    "height": "25-28 cm",
+    "lifespan": "12-15 年",
+    "temperament": "独立、警觉、忠诚、自信",
+    "coat": "长而密的直毛",
+    "exercise": "低到中等运动量",
+    "trainability": "较低，独立固执",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髌骨脱位",
+      "肾病"
+    ]
+  },
+  "Maltese": {
+    "name_cn": "马尔济斯犬",
+    "name_en": "Maltese",
+    "origin": "马耳他",
+    "group": "玩具犬组",
+    "size": "超小型犬",
+    "weight": "1.5-3.5 kg",
+    "height": "20-25 cm",
+    "lifespan": "12-15 年",
+    "temperament": "温柔、活泼、友善、亲人",
+    "coat": "长而柔滑的白色丝质被毛",
+    "exercise": "低运动量，每天15-20分钟",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "髌骨脱位",
+      "牙科疾病",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "Manchester Terrier": {
+    "name_cn": "曼彻斯特梗",
+    "name_en": "Manchester Terrier",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "5-10 kg",
+    "height": "25-41 cm",
+    "lifespan": "14-16 年",
+    "temperament": "活泼、聪明、忠诚、警觉",
+    "coat": "短而光滑的被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "高，聪明易训",
+    "health_risks": [
+      "髌骨脱位",
+      "青光眼",
+      "血友病"
+    ]
+  },
+  "Maremma Sheepdog": {
+    "name_cn": "马雷马牧羊犬",
+    "name_en": "Maremma Sheepdog",
+    "origin": "意大利",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "30-45 kg",
+    "height": "60-73 cm",
+    "lifespan": "11-13 年",
+    "temperament": "忠诚、独立、保护性强、温和",
+    "coat": "厚密白色双层被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "胃扭转"
+    ]
+  },
+  "Mastiff": {
+    "name_cn": "獒犬",
+    "name_en": "Mastiff",
+    "origin": "英国",
+    "group": "工作犬组",
+    "size": "巨型犬",
+    "weight": "54-100 kg",
+    "height": "70-91 cm",
+    "lifespan": "6-10 年",
+    "temperament": "温和、忠诚、勇敢、保护性强",
+    "coat": "短而密的被毛",
+    "exercise": "低到中等运动量",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "心肌病"
+    ]
+  },
+  "Miniature Pinscher": {
+    "name_cn": "迷你杜宾犬",
+    "name_en": "Miniature Pinscher",
+    "origin": "德国",
+    "group": "玩具犬组",
+    "size": "超小型犬",
+    "weight": "3.5-5 kg",
+    "height": "25-30 cm",
+    "lifespan": "12-16 年",
+    "temperament": "活泼、自信、好奇、勇敢",
+    "coat": "短而光滑的被毛",
+    "exercise": "中等运动量，每天30分钟",
+    "trainability": "中等，独立自信",
+    "health_risks": [
+      "髌骨脱位",
+      "进行性视网膜萎缩",
+      "甲状腺功能减退"
+    ]
+  },
+  "Miniature Schnauzer": {
+    "name_cn": "迷你雪纳瑞",
+    "name_en": "Miniature Schnauzer",
+    "origin": "德国",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "5-9 kg",
+    "height": "30-36 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、聪明、友善、警惕",
+    "coat": "刚毛状双层被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "高，聪明易训",
+    "health_risks": [
+      "胰腺炎",
+      "膀胱结石",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "Mixed Breed": {
+    "name_cn": "混血犬",
+    "name_en": "Mixed Breed",
+    "origin": "不固定",
+    "group": "混血犬",
+    "size": "不确定",
+    "weight": "不确定",
+    "height": "不确定",
+    "lifespan": "10-15 年",
+    "temperament": "因品种组合而异",
+    "coat": "不确定",
+    "exercise": "因犬而异",
+    "trainability": "因犬而异",
+    "health_risks": [
+      "因基因组合而异"
+    ]
+  },
+  "Mountain Cur": {
+    "name_cn": "山地猎犬",
+    "name_en": "Mountain Cur",
+    "origin": "美国",
+    "group": "狩猎犬组",
+    "size": "中型犬",
+    "weight": "14-27 kg",
+    "height": "41-66 cm",
+    "lifespan": "10-13 年",
+    "temperament": "勇敢、忠诚、勤劳、保护性强",
+    "coat": "短而密的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，勇敢独立",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "皮肤过敏"
+    ]
+  },
+  "Neapolitan Mastiff": {
+    "name_cn": "那不勒斯獒犬",
+    "name_en": "Neapolitan Mastiff",
+    "origin": "意大利",
+    "group": "工作犬组",
+    "size": "巨型犬",
+    "weight": "50-70 kg",
+    "height": "60-77 cm",
+    "lifespan": "7-9 年",
+    "temperament": "忠诚、保护性强、温和、警觉",
+    "coat": "短而密的被毛，皮肤松弛",
+    "exercise": "低到中等运动量",
+    "trainability": "中等，需有经验主人",
+    "health_risks": [
+      "髋关节发育不良",
+      "心肌病",
+      "眼睑内翻"
+    ]
+  },
+  "Norfolk Terrier": {
+    "name_cn": "诺福克梗",
+    "name_en": "Norfolk Terrier",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "5-7 kg",
+    "height": "23-25 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、勇敢、友善、自信",
+    "coat": "刚毛状双层被毛",
+    "exercise": "中等运动量，每天30分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髌骨脱位",
+      "心脏病",
+      "过敏"
+    ]
+  },
+  "Norwegian Elkhound": {
+    "name_cn": "挪威猎麋犬",
+    "name_en": "Norwegian Elkhound",
+    "origin": "挪威",
+    "group": "狩猎犬组",
+    "size": "中型犬",
+    "weight": "20-27 kg",
+    "height": "48-53 cm",
+    "lifespan": "12-15 年",
+    "temperament": "忠诚、勇敢、独立、友善",
+    "coat": "厚密灰色双层被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "甲状腺功能减退"
+    ]
+  },
+  "Norwich Terrier": {
+    "name_cn": "诺维奇梗",
+    "name_en": "Norwich Terrier",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "5-7 kg",
+    "height": "23-25 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、勇敢、友善、好奇",
+    "coat": "刚毛状双层被毛",
+    "exercise": "中等运动量，每天30分钟",
+    "trainability": "中等，独立",
+    "health_risks": [
+      "髌骨脱位",
+      "气管塌陷",
+      "癫痫"
+    ]
+  },
+  "Old English Sheepdog": {
+    "name_cn": "古英国牧羊犬",
+    "name_en": "Old English Sheepdog",
+    "origin": "英国",
+    "group": "牧羊犬组",
+    "size": "大型犬",
+    "weight": "27-45 kg",
+    "height": "53-61 cm",
+    "lifespan": "10-12 年",
+    "temperament": "温和、聪明、友善、适应力强",
+    "coat": "长而厚的蓬松被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳聋",
+      "小脑发育不全"
+    ]
+  },
+  "Papillon": {
+    "name_cn": "蝴蝶犬",
+    "name_en": "Papillon",
+    "origin": "法国/比利时",
+    "group": "玩具犬组",
+    "size": "超小型犬",
+    "weight": "2-5 kg",
+    "height": "20-28 cm",
+    "lifespan": "13-15 年",
+    "temperament": "聪明、活泼、友善、优雅",
+    "coat": "长而丝质的被毛",
+    "exercise": "低到中等运动量",
+    "trainability": "极高，玩具犬中最聪明",
+    "health_risks": [
+      "髌骨脱位",
+      "进行性视网膜萎缩",
+      "牙科疾病"
+    ]
+  },
+  "Pekingese": {
+    "name_cn": "北京犬",
+    "name_en": "Pekingese",
+    "origin": "中国",
+    "group": "玩具犬组",
+    "size": "超小型犬",
+    "weight": "3-6 kg",
+    "height": "15-23 cm",
+    "lifespan": "12-14 年",
+    "temperament": "独立、忠诚、自信、勇敢",
+    "coat": "长而厚的双层被毛",
+    "exercise": "低运动量，每天15分钟",
+    "trainability": "较低，独立固执",
+    "health_risks": [
+      "呼吸问题",
+      "椎间盘疾病",
+      "眼疾"
+    ]
+  },
+  "Pembroke Welsh Corgi": {
+    "name_cn": "彭布罗克威尔士柯基",
+    "name_en": "Pembroke Welsh Corgi",
+    "origin": "威尔士",
+    "group": "牧羊犬组",
+    "size": "小型犬",
+    "weight": "11-14 kg",
+    "height": "25-30 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、聪明、忠诚、友善",
+    "coat": "中等长度双层被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "高，易训",
+    "health_risks": [
+      "椎间盘疾病",
+      "髋关节发育不良",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "Pharaoh Hound": {
+    "name_cn": "法老王猎犬",
+    "name_en": "Pharaoh Hound",
+    "origin": "马耳他",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "20-25 kg",
+    "height": "53-64 cm",
+    "lifespan": "12-14 年",
+    "temperament": "优雅、聪明、活泼、友善",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "过敏"
+    ]
+  },
+  "Plott Hound": {
+    "name_cn": "普洛特猎犬",
+    "name_en": "Plott Hound",
+    "origin": "美国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "20-27 kg",
+    "height": "51-64 cm",
+    "lifespan": "11-14 年",
+    "temperament": "忠诚、勇敢、聪明、精力充沛",
+    "coat": "短而密的虎斑被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "耳部感染"
+    ]
+  },
+  "Pointer": {
+    "name_cn": "指示犬",
+    "name_en": "Pointer",
+    "origin": "英国",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "20-34 kg",
+    "height": "58-71 cm",
+    "lifespan": "12-17 年",
+    "temperament": "友善、忠诚、精力充沛、优雅",
+    "coat": "短而光滑的被毛",
+    "exercise": "极高运动量，每天1-2小时",
+    "trainability": "高，温和",
+    "health_risks": [
+      "髋关节发育不良",
+      "甲状腺功能减退",
+      "耳部感染"
+    ]
+  },
+  "Pomeranian": {
+    "name_cn": "博美犬",
+    "name_en": "Pomeranian",
+    "origin": "德国/波兰",
+    "group": "玩具犬组",
+    "size": "超小型犬",
+    "weight": "1.5-3.5 kg",
+    "height": "18-22 cm",
+    "lifespan": "12-16 年",
+    "temperament": "活泼、聪明、自信、好奇",
+    "coat": "长而蓬松的双层被毛",
+    "exercise": "低运动量，每天15-20分钟",
+    "trainability": "中等，有时固执",
+    "health_risks": [
+      "髌骨脱位",
+      "气管塌陷",
+      "牙科疾病"
+    ]
+  },
+  "Poodle": {
+    "name_cn": "贵宾犬",
+    "name_en": "Poodle",
+    "origin": "法国/德国",
+    "group": "非运动犬组",
+    "size": "三种体型",
+    "weight": "2-32 kg",
+    "height": "24-60 cm",
+    "lifespan": "12-15 年",
+    "temperament": "聪明、活泼、优雅、忠诚",
+    "coat": "卷曲浓密被毛，不掉毛",
+    "exercise": "中等运动量，每天30-60分钟",
+    "trainability": "极高，智商排名第二",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "癫痫"
+    ]
+  },
+  "Presa Canario": {
+    "name_cn": "加纳利犬",
+    "name_en": "Presa Canario",
+    "origin": "西班牙",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "38-57 kg",
+    "height": "56-66 cm",
+    "lifespan": "9-11 年",
+    "temperament": "忠诚、自信、警觉、保护性强",
+    "coat": "短而粗的被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "中等，需有经验主人",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "心肌病"
+    ]
+  },
+  "Pug": {
+    "name_cn": "巴哥犬",
+    "name_en": "Pug",
+    "origin": "中国",
+    "group": "玩具犬组",
+    "size": "小型犬",
+    "weight": "6-8 kg",
+    "height": "25-33 cm",
+    "lifespan": "12-15 年",
+    "temperament": "温和、活泼、顽皮、亲人",
+    "coat": "短而光滑的被毛",
+    "exercise": "低运动量，每天15-20分钟",
+    "trainability": "中等，有时固执",
+    "health_risks": [
+      "呼吸问题",
+      "眼疾",
+      "肥胖"
+    ]
+  },
+  "Rat Terrier": {
+    "name_cn": "鼠梗",
+    "name_en": "Rat Terrier",
+    "origin": "美国",
+    "group": "梗犬组",
+    "size": "小型犬",
+    "weight": "4-11 kg",
+    "height": "25-46 cm",
+    "lifespan": "15-18 年",
+    "temperament": "活泼、聪明、忠诚、好奇",
+    "coat": "短而光滑的被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "高，聪明易训",
+    "health_risks": [
+      "髌骨脱位",
+      "髋关节发育不良",
+      "过敏"
+    ]
+  },
+  "Red Heeler": {
+    "name_cn": "红色赫勒犬",
+    "name_en": "Red Heeler",
+    "origin": "澳大利亚",
+    "group": "牧羊犬组",
+    "size": "中型犬",
+    "weight": "15-22 kg",
+    "height": "43-51 cm",
+    "lifespan": "12-16 年",
+    "temperament": "忠诚、勤奋、聪明、警惕",
+    "coat": "短而密的双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "极高",
+    "health_risks": [
+      "进行性视网膜萎缩",
+      "髋关节发育不良",
+      "耳聋"
+    ]
+  },
+  "Redbone Coonhound": {
+    "name_cn": "红骨猎浣熊犬",
+    "name_en": "Redbone Coonhound",
+    "origin": "美国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "20-32 kg",
+    "height": "53-69 cm",
+    "lifespan": "11-12 年",
+    "temperament": "友善、温和、忠诚、精力充沛",
+    "coat": "短而光滑的红色被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "胃扭转"
+    ]
+  },
+  "Rhodesian Ridgeback": {
+    "name_cn": "罗德西亚脊背犬",
+    "name_en": "Rhodesian Ridgeback",
+    "origin": "南非",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "32-39 kg",
+    "height": "61-69 cm",
+    "lifespan": "10-12 年",
+    "temperament": "忠诚、独立、勇敢、温和",
+    "coat": "短而密的被毛，脊背有逆毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "皮样窦"
+    ]
+  },
+  "Ridgeback": {
+    "name_cn": "脊背犬",
+    "name_en": "Ridgeback",
+    "origin": "南非",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "32-39 kg",
+    "height": "61-69 cm",
+    "lifespan": "10-12 年",
+    "temperament": "忠诚、独立、勇敢、温和",
+    "coat": "短而密的被毛，脊背有逆毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "皮样窦"
+    ]
+  },
+  "Rottweiler": {
+    "name_cn": "罗威纳犬",
+    "name_en": "Rottweiler",
+    "origin": "德国",
+    "group": "工作犬组",
+    "size": "大型犬",
+    "weight": "35-60 kg",
+    "height": "56-69 cm",
+    "lifespan": "8-11 年",
+    "temperament": "忠诚、自信、勇敢、警觉",
+    "coat": "短而密的黑色+棕褐色被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高，需坚定领导",
+    "health_risks": [
+      "髋关节发育不良",
+      "肘关节发育不良",
+      "骨肉瘤"
+    ]
+  },
+  "Saluki": {
+    "name_cn": "萨路基犬",
+    "name_en": "Saluki",
+    "origin": "中东",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "18-27 kg",
+    "height": "58-71 cm",
+    "lifespan": "12-14 年",
+    "temperament": "优雅、独立、温和、忠诚",
+    "coat": "短毛或丝质长毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "心脏病",
+      "甲状腺功能减退",
+      "髋关节发育不良"
+    ]
+  },
+  "Samoyed": {
+    "name_cn": "萨摩耶犬",
+    "name_en": "Samoyed",
+    "origin": "西伯利亚",
+    "group": "工作犬组",
+    "size": "中型犬",
+    "weight": "16-30 kg",
+    "height": "48-60 cm",
+    "lifespan": "12-14 年",
+    "temperament": "友善、活泼、温和、微笑",
+    "coat": "厚密白色双层被毛",
+    "exercise": "中等运动量，每天45-60分钟",
+    "trainability": "中等，友善温和",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "糖尿病"
+    ]
+  },
+  "Shar Pei": {
+    "name_cn": "沙皮犬",
+    "name_en": "Shar Pei",
+    "origin": "中国",
+    "group": "非运动犬组",
+    "size": "中型犬",
+    "weight": "20-27 kg",
+    "height": "46-51 cm",
+    "lifespan": "8-12 年",
+    "temperament": "独立、忠诚、警觉、保护性强",
+    "coat": "短而粗糙的被毛，皮肤褶皱",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，独立固执",
+    "health_risks": [
+      "皮肤感染",
+      "眼睑内翻",
+      "家族性淀粉样变性"
+    ]
+  },
+  "Shar-Pei": {
+    "name_cn": "沙皮犬",
+    "name_en": "Shar-Pei",
+    "origin": "中国",
+    "group": "非运动犬组",
+    "size": "中型犬",
+    "weight": "20-27 kg",
+    "height": "46-51 cm",
+    "lifespan": "8-12 年",
+    "temperament": "独立、忠诚、警觉、保护性强",
+    "coat": "短而粗糙的被毛，皮肤褶皱",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，独立固执",
+    "health_risks": [
+      "皮肤感染",
+      "眼睑内翻",
+      "家族性淀粉样变性"
+    ]
+  },
+  "Shiba Inu": {
+    "name_cn": "柴犬",
+    "name_en": "Shiba Inu",
+    "origin": "日本",
+    "group": "非运动犬组",
+    "size": "中小型犬",
+    "weight": "8-11 kg",
+    "height": "35-43 cm",
+    "lifespan": "12-16 年",
+    "temperament": "独立、忠诚、警觉、自信",
+    "coat": "厚密双层被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "过敏",
+      "髋关节发育不良",
+      "髌骨脱位"
+    ]
+  },
+  "Shih Tzu": {
+    "name_cn": "西施犬",
+    "name_en": "Shih Tzu",
+    "origin": "中国西藏",
+    "group": "玩具犬组",
+    "size": "小型犬",
+    "weight": "4-7 kg",
+    "height": "20-28 cm",
+    "lifespan": "10-16 年",
+    "temperament": "友善、活泼、亲人、温和",
+    "coat": "长而密的丝质被毛",
+    "exercise": "低运动量，每天15-20分钟",
+    "trainability": "中等，有时固执",
+    "health_risks": [
+      "呼吸问题",
+      "眼疾",
+      "椎间盘疾病"
+    ]
+  },
+  "Siberian Husky": {
+    "name_cn": "西伯利亚哈士奇",
+    "name_en": "Siberian Husky",
+    "origin": "西伯利亚",
+    "group": "工作犬组",
+    "size": "中型犬",
+    "weight": "16-27 kg",
+    "height": "51-60 cm",
+    "lifespan": "12-14 年",
+    "temperament": "友善、活泼、独立、顽皮",
+    "coat": "厚密双层被毛",
+    "exercise": "高运动量，每天1-2小时",
+    "trainability": "较低，独立顽皮",
+    "health_risks": [
+      "髋关节发育不良",
+      "进行性视网膜萎缩",
+      "白内障"
+    ]
+  },
+  "St. Bernard": {
+    "name_cn": "圣伯纳犬",
+    "name_en": "St. Bernard",
+    "origin": "瑞士",
+    "group": "工作犬组",
+    "size": "巨型犬",
+    "weight": "54-82 kg",
+    "height": "66-76 cm",
+    "lifespan": "8-10 年",
+    "temperament": "温和、友善、忠诚、耐心",
+    "coat": "短毛或长毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "眼睑外翻"
+    ]
+  },
+  "Staffordshire Bull Terrier": {
+    "name_cn": "斯塔福郡斗牛梗",
+    "name_en": "Staffordshire Bull Terrier",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "13-17 kg",
+    "height": "36-41 cm",
+    "lifespan": "12-14 年",
+    "temperament": "勇敢、忠诚、活泼、亲人",
+    "coat": "短而光滑的被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "高，友善易训",
+    "health_risks": [
+      "髋关节发育不良",
+      "皮肤过敏",
+      "遗传性白内障"
+    ]
+  },
+  "Staffordshire Terrier": {
+    "name_cn": "斯塔福郡梗",
+    "name_en": "Staffordshire Terrier",
+    "origin": "美国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "25-32 kg",
+    "height": "43-48 cm",
+    "lifespan": "12-16 年",
+    "temperament": "聪明、自信、友善、勇敢",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时",
+    "trainability": "高，需正向激励",
+    "health_risks": [
+      "髋关节发育不良",
+      "心脏病",
+      "皮肤过敏"
+    ]
+  },
+  "Staffy": {
+    "name_cn": "斯塔福犬",
+    "name_en": "Staffy",
+    "origin": "英国",
+    "group": "梗犬组",
+    "size": "中型犬",
+    "weight": "13-17 kg",
+    "height": "36-41 cm",
+    "lifespan": "12-14 年",
+    "temperament": "勇敢、忠诚、活泼、亲人",
+    "coat": "短而光滑的被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "高，友善易训",
+    "health_risks": [
+      "髋关节发育不良",
+      "皮肤过敏",
+      "遗传性白内障"
+    ]
+  },
+  "Staghound": {
+    "name_cn": "猎鹿犬",
+    "name_en": "Staghound",
+    "origin": "澳大利亚",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "25-36 kg",
+    "height": "64-76 cm",
+    "lifespan": "10-15 年",
+    "temperament": "温和、友善、忠诚、独立",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，温和独立",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "骨肉瘤"
+    ]
+  },
+  "Treeing Walker Coonhound": {
+    "name_cn": "树丛猎浣熊犬",
+    "name_en": "Treeing Walker Coonhound",
+    "origin": "美国",
+    "group": "狩猎犬组",
+    "size": "大型犬",
+    "weight": "20-30 kg",
+    "height": "51-69 cm",
+    "lifespan": "11-13 年",
+    "temperament": "活泼、友善、聪明、忠诚",
+    "coat": "短而光滑的被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "中等，独立性强",
+    "health_risks": [
+      "髋关节发育不良",
+      "耳部感染",
+      "胃扭转"
+    ]
+  },
+  "Vizsla": {
+    "name_cn": "维兹拉犬",
+    "name_en": "Vizsla",
+    "origin": "匈牙利",
+    "group": "运动犬组",
+    "size": "中型犬",
+    "weight": "20-27 kg",
+    "height": "53-64 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、友善、忠诚、温和",
+    "coat": "短而光滑的锈金色被毛",
+    "exercise": "高运动量，每天1小时以上",
+    "trainability": "高，温和易训",
+    "health_risks": [
+      "髋关节发育不良",
+      "癫痫",
+      "甲状腺功能减退"
+    ]
+  },
+  "Weimaraner": {
+    "name_cn": "威玛猎犬",
+    "name_en": "Weimaraner",
+    "origin": "德国",
+    "group": "运动犬组",
+    "size": "大型犬",
+    "weight": "25-40 kg",
+    "height": "57-69 cm",
+    "lifespan": "10-13 年",
+    "temperament": "活泼、忠诚、聪明、勇敢",
+    "coat": "短而光滑的银灰色被毛",
+    "exercise": "极高运动量，每天1-2小时",
+    "trainability": "高，但精力旺盛",
+    "health_risks": [
+      "髋关节发育不良",
+      "胃扭转",
+      "甲状腺功能减退"
+    ]
+  },
+  "Welsh Corgi": {
+    "name_cn": "威尔士柯基犬",
+    "name_en": "Welsh Corgi",
+    "origin": "威尔士",
+    "group": "牧羊犬组",
+    "size": "小型犬",
+    "weight": "11-14 kg",
+    "height": "25-30 cm",
+    "lifespan": "12-15 年",
+    "temperament": "活泼、聪明、忠诚、友善",
+    "coat": "中等长度双层被毛",
+    "exercise": "中等运动量，每天30-45分钟",
+    "trainability": "高，易训",
+    "health_risks": [
+      "椎间盘疾病",
+      "髋关节发育不良",
+      "进行性视网膜萎缩"
+    ]
+  },
+  "Whippet": {
+    "name_cn": "惠比特犬",
+    "name_en": "Whippet",
+    "origin": "英国",
+    "group": "狩猎犬组",
+    "size": "中型犬",
+    "weight": "8-15 kg",
+    "height": "44-55 cm",
+    "lifespan": "12-15 年",
+    "temperament": "温顺、安静、敏捷、亲人",
+    "coat": "短毛，易于打理",
+    "exercise": "短时间高强度奔跑+日常散步",
+    "trainability": "中等，需正向激励",
+    "health_risks": [
+      "心律失常",
+      "眼疾",
+      "皮肤敏感"
+    ]
+  },
+  "Wolfhound": {
+    "name_cn": "猎狼犬",
+    "name_en": "Wolfhound",
+    "origin": "爱尔兰",
+    "group": "狩猎犬组",
+    "size": "巨型犬",
+    "weight": "47-54 kg",
+    "height": "76-86 cm",
+    "lifespan": "6-10 年",
+    "temperament": "温和、友善、忠诚、安静",
+    "coat": "粗硬被毛",
+    "exercise": "中等运动量，每天45分钟",
+    "trainability": "中等，温和",
+    "health_risks": [
+      "心脏病",
+      "骨肉瘤",
+      "胃扭转"
+    ]
+  }
+}
